@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Sets character encoding -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Ensures responsive scaling on all devices -->
+    <title>Draggable Navigation Menu</title>
+    <!-- Page title -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- Link to external CSS for styling -->
+
+    <!-- Boxicons CSS for icons -->
+    <link
+      href="https://unpkg.com/boxicons@2.1.1/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav>
+      <!-- Navigation bar container -->
+      <div class="nav-content">
+        <!-- Container for navigation content and toggle button -->
+
+        <div class="toggle-btn">
+          <!-- Button to expand or collapse navigation menu -->
+          <i class="bx bx-plus"></i>
+          <!-- Plus icon from Boxicons -->
+        </div>
+
+        <!-- Navigation links with staggered positions using CSS variable --i -->
+        <span style="--i: 1">
+          <a href="#"><i class="bx bxs-home"></i></a>
+          <!-- Home icon link -->
+        </span>
+        <span style="--i: 2">
+          <a href="#"><i class="bx bxs-camera"></i></a>
+          <!-- Camera icon link -->
+        </span>
+        <span style="--i: 3">
+          <a href="#"><i class="bx bxs-alarm"></i></a>
+          <!-- Alarm icon link -->
+        </span>
+        <span style="--i: 4">
+          <a href="#"><i class="bx bxs-map"></i></a>
+          <!-- Map icon link -->
+        </span>
+        <span style="--i: 5">
+          <a href="#"><i class="bx bxs-cog"></i></a>
+          <!-- Settings/cog icon link -->
+        </span>
+      </div>
+    </nav>
+
+    <!-- Link to JavaScript for menu interactivity (drag, toggle, animations) -->
+    <script src="script.js"></script>
+  </body>
+</html>
